@@ -1,0 +1,41 @@
+# Apple Home Bridge — device configuration
+#
+# How to find device_id and local_key for your Feit devices:
+#   1. Pair all devices in the Feit Electric app (or Smart Life app)
+#   2. Create a free Tuya IoT developer account at https://iot.tuya.com
+#   3. Create a Cloud project and link your app account
+#   4. Run:  pip install tinytuya && python -m tinytuya wizard
+#   5. Copy the device_id and local_key values from devices.json
+#
+# PIN: choose any 8-digit number; you will enter this in Apple Home when pairing.
+
+[bridge]
+name = "Feit Bridge"
+pin  = "11122333"
+
+# ── Feit Smart Wi-Fi LED Light Bulb ───────────────────────────────────────────
+[[devices]]
+name             = "Living Room Bulb"
+type             = "bulb"
+device_id        = "YOUR_DEVICE_ID"
+local_key        = "YOUR_LOCAL_KEY"
+ip               = "192.168.1.100"
+protocol_version = "3.3"
+
+# ── Feit Smart Wi-Fi Dimmer Switch ────────────────────────────────────────────
+[[devices]]
+name             = "Bedroom Dimmer"
+type             = "dimmer"
+device_id        = "YOUR_DEVICE_ID"
+local_key        = "YOUR_LOCAL_KEY"
+ip               = "192.168.1.101"
+protocol_version = "3.3"
+
+# ── Feit Indoor Smart Wi-Fi Plug ──────────────────────────────────────────────
+[[devices]]
+name             = "Office Plug"
+type             = "plug"
+device_id        = "YOUR_DEVICE_ID"
+local_key        = "YOUR_LOCAL_KEY"
+ip               = "192.168.1.102"
+protocol_version = "3.3"

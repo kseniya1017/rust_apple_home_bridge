@@ -1,1 +1,8 @@
 /target
+
+# HAP pairing state persisted by the hap crate
+*.json
+*.persist
+
+# Real device config — keep config.toml (example) but ignore overrides
+config.local.toml
