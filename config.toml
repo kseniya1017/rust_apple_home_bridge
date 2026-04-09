@@ -15,27 +15,35 @@ pin  = "11122333"
 
 # ── Feit Smart Wi-Fi LED Light Bulb ───────────────────────────────────────────
 [[devices]]
-name             = "Living Room Bulb"
+name             = "Sofa bottom bulb"
 type             = "bulb"
-device_id        = "YOUR_DEVICE_ID"
-local_key        = "YOUR_LOCAL_KEY"
-ip               = "192.168.1.100"
+device_id        = "ebc09aa8f71ab33f5dhidf"
+local_key        = "/jR2op(m7iyfl[$&"
+ip               = "192.168.68.75"
+protocol_version = "3.3"
+
+[[devices]]
+name             = "Sofa top bulb"
+type             = "bulb"
+device_id        = "ebebd79d7d7d736913n72g"
+local_key        = "(dfD7r;qk[G;_-pQ"
+ip               = "192.168.68.59"
 protocol_version = "3.3"
 
 # ── Feit Smart Wi-Fi Dimmer Switch ────────────────────────────────────────────
 [[devices]]
-name             = "Bedroom Dimmer"
+name             = "Parents light"
 type             = "dimmer"
-device_id        = "YOUR_DEVICE_ID"
-local_key        = "YOUR_LOCAL_KEY"
-ip               = "192.168.1.101"
+device_id        = "40374727f4cfa22f5e24"
+local_key        = "1zKfdc~N$zZmO@EZ"
+ip               = "192.168.68.53"
 protocol_version = "3.3"
 
 # ── Feit Indoor Smart Wi-Fi Plug ──────────────────────────────────────────────
 [[devices]]
-name             = "Office Plug"
+name             = "Parents night lamps"
 type             = "plug"
-device_id        = "YOUR_DEVICE_ID"
-local_key        = "YOUR_LOCAL_KEY"
-ip               = "192.168.1.102"
+device_id        = "eb97b6e544120c9d0cf3kd"
+local_key        = "M-l?4_NQ>nhp~&9C"
+ip               = "192.168.68.50"
 protocol_version = "3.3"

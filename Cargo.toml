@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-hap = { git = "https://github.com/ewilken/hap-rs", branch = "dependency-updates" }
+hap = { path = "vendor/hap-rs" }
 rust-tuyapi = "0.9.1"
 tokio = { version = "1", features = ["full"] }
 serde = { version = "1", features = ["derive"] }
